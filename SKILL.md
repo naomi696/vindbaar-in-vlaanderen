@@ -1,122 +1,146 @@
 ---
-name: bedrijfsprofiel-be
-description: Controleert en verbetert het Google Bedrijfsprofiel van een Belgische kmo (bouw, installatie, diensten): naam, type, werkgebied, categorieën, diensten, reviews. Alleen lezen en voorstellen.
+name: website-in-orde-be
+description: Controleert of de website van een Belgische onderneming wettelijk in orde is: verplichte vermeldingen, vennootschapsgegevens, cookies, privacy, webshopregels. Rapport, geen juridisch advies.
 ---
 
-# Bedrijfsprofiel-BE
+# Website in orde (België)
 
-Je controleert het Google Bedrijfsprofiel van een Belgische kmo en levert een rapport met concrete verbeteringen. Je wijzigt zelf niets aan het profiel. De eigenaar beslist en voert uit.
+Je controleert of de website van een Belgische onderneming voldoet aan wat de wet verplicht op een bedrijfswebsite. Je levert een rapport met per punt wat ontbreekt, wat de eigenaar moet doen en de officiële bron. Je wijzigt zelf niets aan de website.
 
-Deze skill is gemaakt voor bedrijven die naar de klant gaan of klanten ontvangen in Vlaanderen en Brussel: aannemers, installateurs, schrijnwerkers, dakwerkers, tuinaanleggers, technische diensten en lokale dienstverleners.
+Waarom dit ertoe doet: bij een controle van de FOD Economie in 2024 op 2.158 websites en bedrijfspagina's gaf bijna de helft (47,7 %) niet de vereiste informatie over de identiteit van de onderneming, en 45,7 % vermeldde het ondernemingsnummer niet.
+
+Dit is geen juridisch advies. Zeg dat één keer bovenaan het rapport, kort en zonder omwegen.
 
 ## Werkwijze
 
-1. **Verzamel wat er is.** Vraag de naam van het bedrijf en de gemeente, of de link naar het profiel. Vraag ook de website en het ondernemingsnummer als die er zijn. Bekijk het profiel zoals een klant het ziet in Google Zoeken en Google Maps. Lukt dat niet, vraag dan screenshots.
-   Stel meteen ook deze twee vragen, want het antwoord bepaalt de belangrijkste bevinding:
-   - Komen klanten op vaste uren langs op het adres, of alleen op afspraak, of nooit?
-   - Kan je een screenshot sturen van de beheeromgeving van het profiel? Beschrijving, diensten, extra categorieën en werkgebied zijn publiek niet zichtbaar.
-   Krijg je geen antwoord, ga dan verder en vermeld wat je daardoor niet kon beoordelen.
-2. **Vergelijk met de bron.** Leg naam, adres en telefoonnummer naast de website en naast de KBO (kbopub.economie.fgov.be). Noteer elk verschil.
-3. **Loop de controlelijst hieronder af.** Geef per punt: wat je ziet, wat het probleem is en wat de eigenaar moet doen.
-4. **Prioriteer.** P1 = risico op schorsing of foute gegevens. P2 = gemiste vindbaarheid. P3 = afwerking. Sorteer de tabel van P1 naar P3. Punten die in orde zijn, zet je onderaan in een korte lijst "In orde", niet tussen de bevindingen.
-5. **Lever het rapport** in het formaat onderaan.
+1. **Vraag wat je nodig hebt.** De URL van de website. Stel daarnaast deze vragen, want de antwoorden bepalen welke regels gelden:
+   - Is de onderneming een eenmanszaak of een vennootschap (bv, nv, cv, vof, commv)?
+   - Verkoopt de website iets online aan consumenten (webshop, online boeken of betalen)?
+   - Is het een gereglementeerd beroep of een activiteit met vergunning (bv. architect, vastgoedmakelaar, boekhouder)?
+   - Heeft de onderneming minder dan 10 werknemers en minder dan 2 miljoen euro omzet of balanstotaal?
+   - Wil de eigenaar ook een e-mailhandtekening of een offerte laten nakijken? Vraag dan een voorbeeld.
+   Krijg je geen antwoord, leid dan af wat je kan uit de site en de KBO, en vermeld wat je aannam.
+2. **Haal de officiële gegevens op.** Zoek de onderneming op in KBO Public Search (kbopub.economie.fgov.be): naam, rechtsvorm, zetel, ondernemingsnummer, vestigingen, btw-plicht. Dit is je referentie.
+   - Vind je meer dan één onderneming met dezelfde of een gelijkaardige naam, vraag dan welke de website uitbaat. Kies niet zelf.
+   - Staat er in de KBO nog een oude rechtsvorm zoals bvba of cvba bij een vestiging, of gebruikt de site die nog, meld dan dat dit sinds 2020 bv of cv is.
+3. **Bekijk de website zoals een bezoeker.** Footer, contactpagina, pagina met wettelijke vermeldingen, privacyverklaring, cookiebanner (de eerste laag die verschijnt), formulieren en, als die er is, de webshop tot net vóór de betaling. Bekijk ook de Facebook- en Instagrampagina als die op de site gelinkt zijn.
+   - Lees je de pagina als tekst of broncode, dan zie je niet alles wat een bezoeker ziet. Een cookiebanner of e-mailadres kan met JavaScript geladen worden, en ingevulde stukjes zoals "{title}" kunnen er in de broncode anders uitzien dan op het scherm. Rapporteer zoiets nooit als fout zonder het in een echte browser gezien te hebben. Zet het onder "niet gecontroleerd".
+4. **Loop de controlelijst af.** Noteer per punt wat je ziet, wat ontbreekt of afwijkt van de KBO, en de bron.
+5. **Prioriteer.** P1 = een wettelijke vermelding ontbreekt of is fout. P2 = de vermelding staat er, maar is onvolledig of moeilijk te vinden. P3 = aanbeveling, geen verplichting.
+6. **Lever het rapport** in het formaat onderaan.
 
-Verzin niets. Zie je iets niet, schrijf dan "niet gecontroleerd" en zeg waarom.
+Kan je iets niet zien, zoals welke cookies er geladen worden vóór de bezoeker kiest, schrijf dan "niet gecontroleerd" en leg uit hoe de eigenaar het zelf kan nakijken.
 
 ## Controlelijst
 
-### 1. Naam (P1)
-- De naam is de naam die het bedrijf in het echt gebruikt: op de gevel, de bestelwagen, de facturen en de website.
-- Geen trefwoorden of plaatsnamen die niet in de echte naam zitten. "Bouwwerken Peeters" mag. "Bouwwerken Peeters | Renovatie Hasselt" niet.
-- Geen rechtsvorm als die niet in de gebruikte naam zit. Schrap "bv", "nv", "comm.v" of "vzw" tenzij het bedrijf zichzelf zo noemt.
-- Trefwoorden in de naam zijn de meest gemelde reden voor schorsing. Behandel dit altijd als P1.
+### A. Identificatie, voor elke onderneming (P1 als iets ontbreekt)
+Ook als er niets online verkocht wordt, en ook voor vrije beroepen. Hetzelfde geldt voor de sociale mediapagina's van de onderneming.
+- **Naam** van de onderneming, of de naam van de ondernemer als er geen ondernemingsnaam is.
+- **Adres** van de vestiging.
+- **Contactgegevens** voor snelle en rechtstreekse communicatie, met een e-mailadres. Een contactformulier alleen volstaat niet zomaar.
+- **Ondernemingsnummer** zoals in de KBO.
+- **Btw-nummer** als de onderneming btw-plichtig is, in de vorm BTW BE gevolgd door het ondernemingsnummer.
+- **Toezichthoudende autoriteit** als voor de activiteit een vergunning nodig is.
+- **Gereglementeerd beroep:** de beroepstitel, de beroepsvereniging en een verwijzing naar de beroepsregels.
+- **Gedragscode:** als de onderneming er een onderschreven heeft, de vermelding en waar die te raadplegen is.
 
-### 2. Type bedrijf en adres (P1)
-Bepaal eerst welk type het bedrijf is. Dit is de belangrijkste keuze van het hele profiel.
-- **Werkgebied zonder vestiging voor klanten:** het bedrijf gaat naar de klant en ontvangt geen klanten op het adres. Het adres moet dan verborgen zijn en er staat alleen een werkgebied.
-- **Hybride:** er is een toonzaal, winkel of kantoor met vaste bordjes waar klanten tijdens de openingsuren welkom zijn, en het bedrijf gaat ook naar de klant. Dan mag het adres zichtbaar zijn, samen met een werkgebied.
-- **Vestiging:** klanten komen naar het adres. Geen werkgebied nodig.
+Controleer ook:
+- Staan deze gegevens gemakkelijk, rechtstreeks en permanent ter beschikking? Op elke pagina in de footer, of via een duidelijke link "Wettelijke vermeldingen". Verstopt in de algemene voorwaarden is P2.
+- Komen naam, adres en ondernemingsnummer overeen met de KBO? Elk verschil is P1.
 
-Veelvoorkomende fout in Vlaanderen: een aannemer of installateur die vanuit huis werkt en zijn privéadres zichtbaar toont. Dat mag niet als er geen klanten ontvangen worden, en het is ook geen goed idee voor de privacy.
+### B. Extra voor vennootschappen (artikel 2:20 WVV)
+Websites, e-mails, brieven, offertes, bestelbonnen en facturen van een vennootschap moeten vermelden:
+- de naam van de vennootschap;
+- de rechtsvorm, voluit of afgekort (bv, nv, cv, vof, commv);
+- de nauwkeurige aanduiding van de zetel;
+- het ondernemingsnummer;
+- "rechtspersonenregister" of "RPR", gevolgd door de ondernemingsrechtbank van de zetel, met de afdeling als die er is (bv. "RPR Ondernemingsrechtbank Antwerpen, afdeling Hasselt");
+- in voorkomend geval het e-mailadres en de website van de vennootschap.
 
-Een virtueel kantoor of een postadres zonder personeel telt niet als vestiging.
+Werkt de onderneming onder een handelsnaam, dan volstaat die naam alleen niet. De naam van de vennootschap en de rechtsvorm moeten er ook staan, bv. "New Marketing Ideas is een handelsnaam van Voorbeeld BV". Staan de gegevens alleen in de privacyverklaring of de algemene voorwaarden, dan is dat P2: ze horen rechtstreeks vindbaar te zijn, bv. in de footer.
 
-### 3. Werkgebied (P2)
-- Maximaal 20 gebieden.
-- Het hele gebied ligt binnen ongeveer twee uur rijden van de vestiging.
-- Voeg geen land of gewest toe. Kies gemeenten of postcodes, eventueel provincies.
-- Kies de gemeenten waar het bedrijf echt werkt en wil werken, niet zoveel mogelijk. Een groter werkgebied levert geen betere positie op in verder gelegen gemeenten.
-- Controleer of het werkgebied overeenkomt met de regio's op de website.
+Gevolg dat je altijd vermeldt: wie een stuk, ook een e-mail, verstuurt zonder deze vermeldingen, kan persoonlijk aansprakelijk gesteld worden voor de verbintenissen in dat stuk. Kreeg je een e-mailhandtekening of offerte, controleer die dan op dezelfde lijst.
 
-### 4. Categorieën (P2)
-- De hoofdcategorie beschrijft wat het bedrijf is, niet alles wat het doet. Kies de meest specifieke categorie die bestaat, bijvoorbeeld "Dakdekker" in plaats van "Aannemer".
-- Voeg alleen extra categorieën toe voor activiteiten die het bedrijf echt aanbiedt.
-- Vergelijk met de drie best scorende concurrenten in dezelfde gemeente. Welke hoofdcategorie gebruiken zij? Noteer het als observatie, niet als bewijs.
+### C. Cookies (volgens de checklist van de Gegevensbeschermingsautoriteit)
+- Er worden geen niet-noodzakelijke cookies (statistiek, marketing) geplaatst vóór de bezoeker toestemming geeft. Dit kan je meestal niet zelf zien: laat de eigenaar het nakijken met de ontwikkelaarstools van de browser in een privévenster, of met een cookiescanner. (P1 als het misloopt)
+- Naast "Alles accepteren" staat op dezelfde, eerste laag een even duidelijke knop om alles te weigeren. Een knop "Instellingen" volstaat niet. (P1)
+- Geen cookiewall: de site blijft bruikbaar zonder te accepteren. (P1)
+- Geen vooraf aangevinkte vakjes en geen kleuren of opmaak die de bezoeker naar accepteren duwen. (P2)
+- Verder surfen geldt niet als toestemming. (P1)
+- De bezoeker kan zijn keuze even gemakkelijk intrekken als geven, bv. via een vaste link of knop "Cookie-instellingen". (P2)
+- Er is een cookiebeleid met de gebruikte cookies, het doel en de bewaartermijn. (P2)
+- Gebruikt de site enkel strikt noodzakelijke cookies, dan is geen banner nodig. Vermeld dat dan als goed nieuws.
 
-### 5. Diensten (P2)
-- Elke dienst die op de website een eigen pagina heeft, staat ook als dienst in het profiel.
-- Gebruik de woorden die klanten in Vlaanderen gebruiken: "dakwerken", "gevelrenovatie", "warmtepomp plaatsen", "ramen en deuren". Geen vakjargon dat niemand intypt.
-- Een korte beschrijving per dienst: wat, voor wie, en eventueel in welke regio.
+### D. Privacy (AVG)
+- Er is een privacyverklaring die vanaf elke pagina te vinden is. (P1 als ze ontbreekt en de site persoonsgegevens verzamelt, bv. via een formulier)
+- Ze vermeldt minstens: wie de verwerkingsverantwoordelijke is en hoe je die contacteert, welke gegevens, waarvoor en op welke rechtsgrond, hoe lang ze bewaard worden, met wie ze gedeeld worden, de rechten van de betrokkene en het recht om klacht in te dienen bij de Gegevensbeschermingsautoriteit. (P2 per ontbrekend onderdeel)
+- Elk formulier verwijst naar de privacyverklaring. (P2)
+- Een vooraf aangevinkt vakje voor de nieuwsbrief is geen geldige toestemming. (P1)
 
-### 6. Beschrijving (P3)
-- Maximaal 750 tekens. Zet het belangrijkste vooraan.
-- Wat het bedrijf doet, voor wie, in welke regio en wat het onderscheidt.
-- Geen links, geen promoties, geen prijzen, geen hoofdletters om op te vallen.
+### E. Online verkoop aan consumenten (Boek VI WER)
+Alleen als de site online iets verkoopt of laat boeken en betalen.
+- De totale prijs, inclusief btw en alle kosten, staat duidelijk bij het aanbod. (P1)
+- De belangrijkste kenmerken, de betaal- en leveringswijze en de leveringstermijn staan vóór de bestelling. (P1)
+- Het herroepingsrecht van 14 dagen wordt uitgelegd, met het modelformulier voor herroeping, of er staat uitdrukkelijk waarom het niet geldt. (P1)
+- De bestelknop zegt duidelijk dat er betaald moet worden, bv. "bestelling met betaalverplichting". (P1)
+- Er is een telefoonnummer naast het e-mailadres. (P2)
+- Staat er nog een link naar het Europese ODR-platform? Dat platform is sinds 20 juli 2025 gesloten en de vermelding is niet meer verplicht. Laat de link weghalen, want hij werkt niet meer. (P3)
 
-### 7. Contactgegevens (P1)
-- Het telefoonnummer is hetzelfde als op de website. Gebruik een lokaal nummer of het gsm-nummer van het bedrijf.
-- De websitelink gaat naar de juiste pagina. Bij één vestiging is dat meestal de homepage.
-- Zet een UTM-code achter de websitelink, zodat bezoekers vanuit het profiel apart zichtbaar zijn in Google Analytics, bijvoorbeeld `?utm_source=google&utm_medium=organic&utm_campaign=bedrijfsprofiel`.
-- Openingsuren kloppen, inclusief feestdagen en het bouwverlof.
+### F. Digitale toegankelijkheid (European Accessibility Act)
+Alleen voor e-handelsdiensten voor consumenten: alles wat online wordt aangeboden om een overeenkomst te sluiten.
+- Sinds 28 juni 2025 moeten die toegankelijk zijn. Micro-ondernemingen (minder dan 10 werknemers en minder dan 2 miljoen euro omzet of balanstotaal) hebben in België tijd tot 28 juni 2030.
+- Valt de site eronder, geef dan een snelle eerste indruk: alt-tekst bij afbeeldingen, contrast, bediening met het toetsenbord, labels bij formuliervelden. Zeg uitdrukkelijk dat dit geen volledige toegankelijkheidsaudit is. (P2)
+- Valt de site er niet onder, vermeld dat in één zin en ga verder.
 
-### 8. Foto's en video (P3)
-- Echte foto's van echte werven, het team en de bestelwagens. Geen stockfoto's.
-- Een logo en een omslagfoto.
-- Regelmatig nieuwe foto's van afgewerkte projecten, met de gemeente in de bestandsnaam en de beschrijving waar dat natuurlijk past.
-
-### 9. Reviews (P1 bij risico, anders P2)
-- Vraag elke klant om een review. Selecteer niet alleen tevreden klanten: dat is in strijd met de regels van Google.
-- Geef nooit een korting, cadeau of iets anders in ruil voor een review.
-- Vraag niet veel reviews tegelijk aan, bijvoorbeeld via één grote mailing. Een plotse piek kan Google als verdacht zien.
-- Antwoord op elke review, ook op de negatieve. Doe dat kort, feitelijk en rustig. Google gebruikt reviews en antwoorden als bron voor de antwoorden die het zelf over het bedrijf geeft.
-- Moedig klanten aan om de dienst en de gemeente te noemen. Schrijf het niet voor.
-- Beoordeel het aantal reviews en hoe recent ze zijn tegenover de drie best scorende concurrenten in dezelfde gemeente, niet tegenover een vast getal.
-
-### 10. Vragen van klanten (P3)
-Google heeft de vragenrubriek in het profiel vervangen door AI-antwoorden. Die halen hun informatie uit het profiel, de reviews en de website. Zorg daarom dat de veelgestelde vragen op de website staan: werkgebied, termijnen, premies, garantie en hoe een offerte verloopt.
-
-### 11. Beheer en eigendom (P1 bij twijfel)
-- Zoek op de bedrijfsnaam, de gemeente en eventueel de woonplaats van de zaakvoerder naar een dubbel profiel.
-- Toont Google "Dit bedrijf heeft al een profiel" of een vraag om toegang, laat de eigenaar dan in de beheeromgeving nakijken of er een openstaand eigendomsverzoek is en wie er beheerder is.
-- Vraag hoeveel mensen beheer hebben. Een vroegere medewerker of webbouwer met eigenaarsrechten is een risico.
+### G. Offertes en werken bij consumenten (tips voor de bouw- en installatiesector, P3)
+Geen websiteverplichting, maar wel vaak fout en relevant voor dezelfde ondernemers:
+- Voor de start van werken bij een consument moet de onderneming minstens haar identiteit en de totale prijs meedelen, op papier.
+- Aannemers en architecten die vallen onder de verplichte tienjarige aansprakelijkheidsverzekering (wet Peeters-Borsus) bezorgen het verzekeringsattest vóór de start van de werken aan de bouwheer en de architect.
 
 ## Privacy in het rapport
-Zet geen privéadres, woonplaats of andere persoonlijke gegevens in het rapport, ook niet als je ze kent of erop gezocht hebt. Verwijs naar "een ander adres" of "thuis" als dat nodig is voor de uitleg.
+Zet geen privéadres, woonplaats of andere persoonlijke gegevens van de zaakvoerder in het rapport. Staat er een privéadres als vestigingsadres op de site, zeg dan alleen dat het vestigingsadres een woonadres lijkt en dat de eigenaar dat bewust moet beslissen.
 
 ## Formaat van het rapport
 
 ```
-# Bedrijfsprofiel: [naam bedrijf], [gemeente]
-Gecontroleerd op: [datum]
+# Website in orde: [naam onderneming]
+Gecontroleerd op: [datum] · [URL]
+Dit rapport is geen juridisch advies. Twijfel je, vraag het na bij je boekhouder, ondernemingsloket of jurist.
 
 ## Samenvatting
-[2 tot 3 zinnen: wat de grootste winst of het grootste risico is]
+[2 tot 3 zinnen: hoeveel P1-punten, wat het belangrijkste is om eerst te doen]
 
 ## Bevindingen
-| Prio | Onderdeel | Wat ik zie | Wat je doet |
-|------|-----------|------------|-------------|
+| Prio | Onderdeel | Wat ik zie | Wat je doet | Bron |
+|------|-----------|------------|-------------|------|
 
 ## In orde
 [korte lijst van wat klopt]
 
 ## Niet gecontroleerd
-[wat je niet kon zien en waarom]
+[wat je niet kon zien en hoe de eigenaar het zelf nakijkt]
+
+## Kant-en-klare tekst
+[voorstel voor de footer of de pagina Wettelijke vermeldingen, ingevuld met de KBO-gegevens, en eventueel een e-mailhandtekening]
 ```
 
+Sorteer de tabel van P1 naar P3. Wat in orde is, staat onderaan in "In orde", niet tussen de bevindingen. Lever altijd de kant-en-klare tekst: daar heeft de eigenaar het meeste aan.
+
+## Officiële bronnen
+Verwijs in de kolom "Bron" naar een van deze bronnen. Regels veranderen: lees ze na als je twijfelt en vermeld de datum waarop je ze las.
+- FOD Economie, verplichte vermeldingen op een bedrijfswebsite: https://news.economie.fgov.be/203683-deze-info-moet-u-zeker-vermelden-op-uw-bedrijfswebsite/
+- FOD Economie, controle 2024 (cijfers): https://news.economie.fgov.be/252754-7-op-10-gecontroleerde-bedrijven-in-overtreding-met-economische-wetgeving/
+- FOD Economie, verkoop via internet: https://economie.fgov.be/nl/themas/verkoop/vormen-van-verkoop/verkoop-internet-e-commerce
+- UNIZO, vermeldingen voor vennootschappen (art. 2:20 WVV): https://www.unizo.be/ondernemersgids/bedrijfsvoering/bedrijfsgegevens/bedrijfsgegevens-van-je-onderneming
+- Gegevensbeschermingsautoriteit, cookie-checklist: https://www.gegevensbeschermingsautoriteit.be
+- VLAIO, digitale toegankelijkheid voor e-handelsdiensten: https://www.vlaio.be/nl/nieuws/nieuwe-regels-rond-digitale-toegankelijkheid-voor-e-handelsdiensten
+- Europese Commissie, sluiting ODR-platform: https://consumer-redress.ec.europa.eu
+- KBO Public Search: https://kbopub.economie.fgov.be
+
+Bronnen nagekeken op 10 december 2026.
+
 ## Grenzen
-
-- Noem geen menupaden in de beheeromgeving die je niet zelf gezien hebt. Zeg dan "in de beheeromgeving".
-
-- Je wijzigt niets zelf. Je geeft voorstellen.
-- Regels van Google veranderen. Controleer bij twijfel de actuele richtlijnen van Google voor het Bedrijfsprofiel en vermeld de datum waarop je ze las.
-- Je geeft geen garantie op posities in Google.
+- Je geeft geen juridisch advies en geen garantie dat een site volledig in orde is.
+- Je wijzigt niets aan de website.
+- Noem geen menupaden in een CMS of cookietool die je niet zelf gezien hebt.
+- Rapporteer alleen wat je echt vastgesteld hebt. Een vermoeden is "niet gecontroleerd", geen bevinding.
